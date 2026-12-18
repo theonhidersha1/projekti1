@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TradeX</title>
+    <link rel="stylesheet" href="projekt.css">
+    <script src="https://unpkg.com/lightweight-charts@4.2.0/dist/lightweight-charts.standalone.production.js"></script>
+</head>
+<body>
+
+<header>
+    <h1>Trade<span>X</span></h1>
+    <div class="market-status">● SIMULATED MARKET</div>
+</header>
+
+<main>
+    <section class="summary">
+        <div class="card">
+            <p>Available Balance</p>
+            <h2 id="balance">$10,000.00</h2>
+        </div>
+        <div class="card">
+            <p>Total Portfolio Vd   alue</p>
+            <h2 id="portfolioValue">$10,000.00</h2>
+        </div>
+        <div class="card">
+            <p>Total Profit / Loss</p>
+            <h2 id="profit">$0.00</h2>
+        </div>
+    </section>
+
+    <section class="panel chart-panel">
+        <div class="chart-header">
+            <div>
+                <h2 id="chartTitle">Apple (AAPL)</h2>
+                <h3 id="chartPrice">$0.00</h3>
+            </div>
+
+            <select id="stockSelector">
+                <option value="0">Apple (AAPL)</option>
+                <option value="1">Tesla (TSLA)</option>
+                <option value="2">NVIDIA (NVDA)</option>
+                <option value="3">Amazon (AMZN)</option>
+                <option value="4">Google (GOOGL)</option>
+            </select>
+        </div>
+
+        <div id="chart"></div>
+        <p class="chart-note">Candlestick chart · New candle every 3 seconds</p>
+    </section>
+
+    <section class="panel">
+        <h2>Market</h2>
+        <div id="stocks"></div>
+    </section>
+
+    <section class="panel">
+        <h2>Your Portfolio</h2>
+        <div id="holdings"></div>
+    </section>
+
+    <button id="resetBtn" class="reset">Reset Account</button>
+</main>
+
+<script src="projekt.js"></script>
+</body>
+</html>
